@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  body {
+    background-color: #FAF8F5;
+    color: #1A1714;
+    overflow-x: hidden;
+  }
+}
+
+/* Subtle luxury scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(184, 138, 68, 0.28);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(184, 138, 68, 0.5);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Soft ambient hero mesh */
+.luxury-mesh {
+  background-image:
+    radial-gradient(at 12% 18%, rgba(212, 175, 110, 0.16) 0px, transparent 50%),
+    radial-gradient(at 88% 12%, rgba(200, 90, 50, 0.08) 0px, transparent 48%),
+    radial-gradient(at 50% 95%, rgba(45, 106, 79, 0.07) 0px, transparent 52%);
+}
+
+/* Print only tent card when printing QR Studio */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-qr-card,
+  #printable-qr-card * {
+    visibility: visible;
+  }
+  #printable-qr-card {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: none !important;
+    border: 1px solid #d4af6e !important;
+  }
+}
+
+/* Smart phone subtle glass frame */
+.phone-bezel {
+  box-shadow:
+    0 0 0 10px #1A1714,
+    0 0 0 12px #363029,
+    0 34px 90px -20px rgba(26, 23, 20, 0.45);
+}
