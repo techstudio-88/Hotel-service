@@ -213,11 +213,11 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onNavigate }) => {
               Book Demo
             </button>
             <button
-              onClick={() => onNavigate('split')}
+              onClick={() => onNavigate('dashboard')}
               className="inline-flex items-center gap-1.5 rounded-full bg-espresso px-4 py-2 text-xs font-bold text-ivory shadow-sm hover:bg-charcoal transition-colors"
             >
               <Sparkles className="h-3.5 w-3.5 text-gold-light" />
-              Try Live Software
+              Open Software OS
             </button>
           </div>
 

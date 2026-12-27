@@ -1,13 +1,14 @@
 export type CurrencyCode = 'INR' | 'USD' | 'EUR';
 
 export type AppView =
-  | 'showcase'
-  | 'split'
+  | 'dashboard'
   | 'guest'
+  | 'split'
   | 'kitchen'
   | 'housekeeping'
   | 'frontdesk'
-  | 'admin';
+  | 'admin'
+  | 'website';
 
 export type GuestTab = 'home' | 'dining' | 'services' | 'concierge' | 'activity';
 

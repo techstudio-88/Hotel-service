@@ -66,10 +66,4 @@
   }
 }
 
-/* Smart phone subtle glass frame */
-.phone-bezel {
-  box-shadow:
-    0 0 0 10px #1A1714,
-    0 0 0 12px #363029,
-    0 34px 90px -20px rgba(26, 23, 20, 0.45);
-}
+/* Subtle soft glow utilities */
